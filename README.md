@@ -1,2 +1,2 @@
-# .github
-KAMK TTV24SP kurrsin GitHub repository
+# KAMK TTV24SP kurrsin GitHub repository
+
